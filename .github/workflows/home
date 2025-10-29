@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Weel - Wellness made simple. Discover tips on healthy living, fitness, and mindfulness for a balanced, happy life." />
+  <title>Weel | Wellness Made Simple</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      color: #333;
+      background-color: #f9f9f9;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #6dcf8c, #4ca3dd);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 0;
+    }
+
+    nav {
+      background: white;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      color: #4ca3dd;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #6dcf8c;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      color: #4ca3dd;
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #6dcf8c;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #4ca3dd;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 50px;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to Weel</h1>
+    <p>Wellness Made Simple — Live Healthier, Happier, and More Balanced</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Wellness Tips</a>
+    <a href="#">Recipes</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section>
+    <h2>Your Journey to Wellness Starts Here</h2>
+    <p>
+      At <strong>Weel</strong>, we make healthy living easy and enjoyable. Explore simple ways to
+      eat better, move more, and live mindfully — without stress or perfection.
+    </p>
+    <p>
+      Discover expert advice, delicious recipes, and lifestyle inspiration that help you feel your best
+      every day.
+    </p>
+    <a href="#" class="btn">Start Your Journey</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Weel. All rights reserved. | Designed with ❤️ for a healthier world.</p>
+  </footer>
+
+</body>
+</html>
